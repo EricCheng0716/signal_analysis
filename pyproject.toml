@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "signal-analysis"
+version = "1.0.0"
+description = "Quantitative evaluation pipeline for testing the efficacy of the forecasting signal."
+authors = ["Eric Cheng <chuanrui.cheng.ubc@gmail.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "2.2.0"
+numpy = "1.26.3"
+scipy = "1.12.0"
+matplotlib = "3.8.2"
+seaborn = "0.13.1"
+statsmodels = "0.14.1"
+openpyxl = "^3.1.5"
+pyarrow = "^24.0.0"
+pandas-market-calendars = "^5.4.0"
+loguru = "^0.7.3"
+pyyaml = "^6.0.3"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
